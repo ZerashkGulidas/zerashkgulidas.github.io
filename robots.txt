@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zerashkgulidas.github.io/flat-pickup/sitemap.xml
