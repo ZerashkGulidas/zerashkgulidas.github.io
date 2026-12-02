@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zerashkgulidas.github.io/flat-pickup/sitemap.xml
+Sitemap: https://zerashkgulidas.github.io/parcel/sitemap.xml
