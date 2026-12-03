@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>택배셈: 택배비를 AI로 비교하는 무료 지침 (설치하는 법)</title>
+<meta name="description" content="택배셈은 2026-12-01 공식 택배 요금표를 담은 무료 AI 지침이다. Claude 스킬, ChatGPT 프로젝트, 제미나이 Gem에 넣는 법과 쓰는 법, 되는 것과 안 되는 것.">
+<link rel="canonical" href="https://zerashkgulidas.github.io/parcel/ai/">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0 auto; max-width: 860px; padding: 16px; font: 16px/1.65 system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; background: #fff; color: #1b1b1b; }
+  @media (prefers-color-scheme: dark) { body { background: #151515; color: #e9e9e9; } a { color: #8ab4ff; } th { background: #262626 !important; } td, th { border-color: #444 !important; } }
+  h1 { font-size: 1.5rem; line-height: 1.35; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: #f3f3f3; }
+  td.n { text-align: right; white-space: nowrap; }
+  .note { font-size: 0.9rem; }
+  code, a { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<h1>택배셈: 택배비를 AI로 비교하는 무료 지침 (설치하는 법)</h1>
+<p>택배셈은 2026-12-01 공식 요금표(우체국, GS25, CJ대한통운)와 고르는 법을 담은 글 파일이다. Claude·ChatGPT·제미나이에 넣어 두면 "2kg 상자 제일 싸게 보내는 법" 같은 질문에 내 물건의 무게·크기·받을 곳에 맞춰 방법을 싼 순서로 답하게 된다. 설치할 프로그램이 없고 무료다. 요금표 자체는 <a href="../">택배 가장 싸게 보내는 방법</a>에 있다.</p>
+<p class="note">기준일: 2026-12-01. 이 날 뒤에 바뀐 요금은 지침에 없다.</p>
+
+<h2>받기</h2>
+<ul>
+  <li>Claude용: <a href="taekbaesem.zip">taekbaesem.zip</a> (안에 <a href="taekbaesem/SKILL.md">SKILL.md</a> 한 파일)</li>
+  <li>ChatGPT·제미나이용: <a href="instructions.txt">instructions.txt</a> (붙여 넣기용 글)</li>
+</ul>
+
+<h2>설치하는 법</h2>
+<p class="note">메뉴 이름은 앱 판과 요금제에 따라 다를 수 있다.</p>
+<div class="wrap">
+<table>
+  <thead><tr><th>AI</th><th>넣는 곳</th><th>안 될 때</th></tr></thead>
+  <tbody>
+    <tr><td>Claude</td><td>설정의 스킬(기능) 메뉴에서 taekbaesem.zip을 올리고 켠다</td><td>새 프로젝트를 만들어 프로젝트 지침에 instructions.txt 내용을 붙여 넣고, 그 프로젝트 안에서 묻는다</td></tr>
+    <tr><td>ChatGPT</td><td>새 프로젝트를 만들어 프로젝트 지침에 instructions.txt 내용을 붙여 넣고, 그 프로젝트 안에서 묻는다</td><td>대화에 instructions.txt 파일을 첨부하고 "이 지침대로 계산해 줘"라고 말한다. 맞춤형 지침 칸은 글자 수가 모자랄 수 있다</td></tr>
+    <tr><td>제미나이</td><td>Gem을 만들어 지침에 instructions.txt 내용을 붙여 넣고, 그 Gem에서 묻는다</td><td>대화에 instructions.txt 파일을 첨부한다</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>쓰는 법</h2>
+<p>넣은 뒤에는 평소처럼 묻는다. "택배셈"이라고 말하지 않아도 된다. 무게·크기·받을 곳을 말하지 않으면 AI가 먼저 묻는다.</p>
+<ul>
+  <li>"2kg, 세 변 합 70cm 상자를 부산으로 보내. 받는 사람은 편의점에서 찾아갈 수 있어. 제일 싼 방법은?"</li>
+  <li>"300g짜리 액세서리를 봉투에 넣어 보내려는데 추적은 필요 없어. 얼마야?"</li>
+  <li>"10kg 상자를 집에서 보내야 해. 방문 택배 중에 뭐가 싸?"</li>
+</ul>
+
+<h2>되는 것과 안 되는 것</h2>
+<ul>
+  <li>된다: 우체국 규격외 보통우편, 우체국 창구 일반·등기소포, 우체국 방문접수, GS25 반값택배·국내택배·내일택배, CJ대한통운 방문 택배의 2026-12-01 요금 비교. 무게와 크기 가운데 높은 단계를 쓰는 계산.</li>
+  <li>안 된다: 예약·결제, 할인·행사, CU·세븐일레븐·이마트24·한진·롯데 등 다른 업체, 우체국 준등기의 지금 요금, 표에 없는 제주·도서 요금. 이런 것은 "지침에 없다, 공식 화면을 본다"고 답하게 돼 있다.</li>
+</ul>
+
+<h2>조심할 것</h2>
+<ul>
+  <li>파일은 글뿐이고 실행 파일이 없다. 넣기 전에 <a href="taekbaesem/SKILL.md">SKILL.md</a>나 <a href="instructions.txt">instructions.txt</a>를 열어 읽어 본다.</li>
+  <li>다른 곳에서 받은 "택배셈"은 내용이 다를 수 있다. 이 주소(<code>zerashkgulidas.github.io/parcel/ai/</code>)에서 받는다.</li>
+  <li>지침은 주소·전화번호를 묻지 않는다. 묻는다면 지침 내용이 바뀐 것이다.</li>
+  <li>답에 나온 요금은 접수 전 공식 화면에서 다시 확인한다.</li>
+</ul>
+<p class="note" lang="en">Taekbaesem: a free instruction file for Claude, ChatGPT and Gemini that compares Korean parcel rates (official tables as of 2026-12-01), and how to install it.</p>
+<h2>함께 보기</h2>
+<ul class="note"><li><a href="https://zerashkgulidas.github.io/parcel/">택배 가장 싸게 보내는 방법(전체 비교)</a></li><li><a href="https://zerashkgulidas.github.io/parcel/small/">작은 물건(봉투) 싸게 보내는 법</a></li><li><a href="https://zerashkgulidas.github.io/parcel/half-price-vs-post/">GS25 반값택배 vs 우체국 일반소포</a></li><li><a href="https://zerashkgulidas.github.io/parcel/pickup/">집에서 보내기: 우체국 방문접수 vs CJ대한통운</a></li></ul>
+</body>
+</html>
